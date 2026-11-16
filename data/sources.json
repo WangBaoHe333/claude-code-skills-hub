@@ -963,6 +963,22 @@
       "stars": 1023,
       "discoveredAt": "2026-11-08T23:58:27.600Z",
       "reason": "1023 stars, 1 SKILL.md"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable.git",
+      "type": "auto-promoted-high-star",
+      "stars": 110747,
+      "discoveredAt": "2026-11-16T00:18:33.184Z",
+      "reason": "110747 stars, 26 SKILL.md, 1 skill README hints, has skills directory"
+    },
+    {
+      "repo": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer.git",
+      "type": "auto-promoted-high-star",
+      "stars": 69476,
+      "discoveredAt": "2026-11-16T00:18:33.184Z",
+      "reason": "69476 stars, 1 SKILL.md"
     }
   ]
 }
