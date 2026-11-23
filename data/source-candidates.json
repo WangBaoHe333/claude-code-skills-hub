@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T00:18:33.185Z",
+  "generatedAt": "2026-11-23T01:05:43.265Z",
   "queries": [
     "claude code skills",
     "claude skills",
@@ -16,60 +16,44 @@
   "errors": [
     {
       "query": "filename:SKILL.md \"Claude Code\"",
-      "error": "GitHub API 429: {\"message\":\"try again in 731.807612481s\",\"documentation_url\":\"https://docs.github.com/rest/search/search#search-code\",\"status\":\"429\"}"
+      "error": "GitHub API 429: {\"message\":\"try again in 125.658225444s\",\"documentation_url\":\"https://docs.github.com/rest/search/search#search-code\",\"status\":\"429\"}"
     },
     {
       "query": "filename:SKILL.md \"Claude\"",
-      "error": "GitHub API 429: {\"message\":\"try again in 731.671372475s\",\"documentation_url\":\"https://docs.github.com/rest/search/search#search-code\",\"status\":\"429\"}"
+      "error": "GitHub API 429: {\"message\":\"try again in 125.54115763s\",\"documentation_url\":\"https://docs.github.com/rest/search/search#search-code\",\"status\":\"429\"}"
     },
     {
       "query": "path:.claude/skills filename:SKILL.md",
-      "error": "GitHub API 429: {\"message\":\"try again in 731.56859261s\",\"documentation_url\":\"https://docs.github.com/rest/search/search#search-code\",\"status\":\"429\"}"
+      "error": "GitHub API 429: {\"message\":\"try again in 125.423877624s\",\"documentation_url\":\"https://docs.github.com/rest/search/search#search-code\",\"status\":\"429\"}"
     },
     {
       "query": "path:skills filename:SKILL.md \"Claude\"",
-      "error": "GitHub API 429: {\"message\":\"try again in 731.462191643s\",\"documentation_url\":\"https://docs.github.com/rest/search/search#search-code\",\"status\":\"429\"}"
+      "error": "GitHub API 429: {\"message\":\"try again in 125.320529607s\",\"documentation_url\":\"https://docs.github.com/rest/search/search#search-code\",\"status\":\"429\"}"
     }
   ],
   "autoPromote": {
     "enabled": true,
     "minStars": 1000,
     "promoted": [
-      "pbakaus/impeccable",
-      "blader/humanizer"
+      "ZhuLinsen/daily_stock_analysis"
     ]
   },
-  "count": 2,
+  "count": 1,
   "candidates": [
     {
-      "repo": "pbakaus/impeccable",
-      "url": "https://github.com/pbakaus/impeccable.git",
-      "stars": 110747,
-      "forks": 6617,
-      "pushedAt": "2026-11-16T00:05:00Z",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "skillFileCount": 26,
-      "readmeSkillHintCount": 1,
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis.git",
+      "stars": 73711,
+      "forks": 58066,
+      "pushedAt": "2026-11-22T03:22:02Z",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "skillFileCount": 9,
+      "readmeSkillHintCount": 0,
       "hasSkillsDir": true,
       "hasClaudeSkillsPath": true,
       "claudeSignal": true,
-      "score": 1581,
-      "reason": "110747 stars, 26 SKILL.md, 1 skill README hints, has skills directory"
-    },
-    {
-      "repo": "blader/humanizer",
-      "url": "https://github.com/blader/humanizer.git",
-      "stars": 69476,
-      "forks": 5470,
-      "pushedAt": "2026-11-10T01:35:15Z",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
-      "skillFileCount": 1,
-      "readmeSkillHintCount": 0,
-      "hasSkillsDir": false,
-      "hasClaudeSkillsPath": false,
-      "claudeSignal": true,
-      "score": 634,
-      "reason": "69476 stars, 1 SKILL.md"
+      "score": 961,
+      "reason": "73711 stars, 9 SKILL.md, has skills directory"
     }
   ]
 }
