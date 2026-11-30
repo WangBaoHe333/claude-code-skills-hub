@@ -987,6 +987,14 @@
       "stars": 73711,
       "discoveredAt": "2026-11-23T01:05:43.264Z",
       "reason": "73711 stars, 9 SKILL.md, has skills directory"
+    },
+    {
+      "repo": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute.git",
+      "type": "auto-promoted-high-star",
+      "stars": 91192,
+      "discoveredAt": "2026-11-30T02:10:16.803Z",
+      "reason": "91192 stars, 53 SKILL.md, 1 skill README hints, has skills directory"
     }
   ]
 }
