@@ -995,6 +995,38 @@
       "stars": 91192,
       "discoveredAt": "2026-11-30T02:10:16.803Z",
       "reason": "91192 stars, 53 SKILL.md, 1 skill README hints, has skills directory"
+    },
+    {
+      "repo": "bamlab/flashlight",
+      "url": "https://github.com/bamlab/flashlight.git",
+      "type": "auto-promoted-high-star",
+      "stars": 1618,
+      "discoveredAt": "2026-12-14T09:07:19.328Z",
+      "reason": "1618 stars, 28 SKILL.md, has skills directory"
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill.git",
+      "type": "auto-promoted-high-star",
+      "stars": 87340,
+      "discoveredAt": "2026-12-14T09:07:19.328Z",
+      "reason": "87340 stars, 2 SKILL.md, has skills directory"
+    },
+    {
+      "repo": "srizzon/git-city",
+      "url": "https://github.com/srizzon/git-city.git",
+      "type": "auto-promoted-high-star",
+      "stars": 6025,
+      "discoveredAt": "2026-12-14T09:07:19.328Z",
+      "reason": "6025 stars, 1 SKILL.md, 2 skill README hints, has skills directory"
+    },
+    {
+      "repo": "liangdabiao/ecom-details-image",
+      "url": "https://github.com/liangdabiao/ecom-details-image.git",
+      "type": "auto-promoted-high-star",
+      "stars": 2081,
+      "discoveredAt": "2026-12-14T09:07:19.328Z",
+      "reason": "2081 stars, 1 SKILL.md"
     }
   ]
 }
